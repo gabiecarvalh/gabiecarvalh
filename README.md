@@ -117,7 +117,7 @@ Acompanhe meus repositórios, estudos e contribuições diretamente pelo meu per
 
 **E-mail:** gabrieladdcarvalho@gmail.com
 
-**GitHub:** [@gabiecarvalh](https://github.com/gabiecarvalh)
+**Linkedin:** [@gabiecarvalh](https://www.linkedin.com/in/gabriela-de-carvalho-aa19b1266/)
 
 ---
 
