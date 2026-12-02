@@ -45,7 +45,6 @@ Atualmente, estou construindo minha base em programação e explorando o univers
 
 <div>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Portugol-8B1E3F?style=for-the-badge" />
 </div>
 
 **Em aprendizado**
