@@ -1,83 +1,131 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Gabriela%20de%20Carvalho&fontSize=40&fontColor=ffffff&animation=fadeIn&desc=Dados%20%E2%80%A2%20IA%20%E2%80%A2%20Kotlin&descAlignY=68" width="100%" alt="banner"/>
-
----
-
-## 👩‍💻 Sobre mim
-
-Sou estudante de **ADS** e gosto de descobrir o que os dados têm a dizer.
-Aqui eu guardo meus projetos de **análise de dados**, **inteligência artificial** e **desenvolvimento Android**.
-
-> 💡 *"Dados sem contexto são só números. Com contexto, viram decisões."*
-
----
-
-## 🛠️ Minha caixa de ferramentas
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+# 🥀 Gabriela de Carvalho
+
+### Estudante de Análise e Desenvolvimento de Sistemas
+
+*Transformando curiosidade em conhecimento, um projeto de cada vez.*
+
+<img src="https://img.shields.io/badge/FOCO-ANÁLISE%20DE%20DADOS-8B1E3F?style=for-the-badge" />
+<img src="https://img.shields.io/badge/NÍVEL-EM%20APRENDIZADO-8B1E3F?style=for-the-badge" />
 
 </div>
 
 ---
 
-## 🗺️ Minha jornada
+## 🖤 Sobre mim
 
-```mermaid
-flowchart LR
-    A[📚 Faculdade de ADS] --> B[🐍 Python + SQL]
-    B --> C[📊 Power BI]
-    C --> D[🤖 IA e Machine Learning]
-    A --> E[📱 Kotlin + Android]
-    D --> F[🚀 Projetos no GitHub]
-    E --> F
-```
+Olá! Sou Gabriela, estudante de **Análise e Desenvolvimento de Sistemas (ADS)**.
 
----
+Estou no início da minha jornada na tecnologia e tenho interesse especial em análise de dados, inteligência artificial e desenvolvimento de software.
 
-## 🚧 Projetos em destaque
+Gosto de aprender na prática, explorar novas ferramentas e transformar conhecimentos em pequenos projetos.
 
-| Projeto | O que faz | Tecnologias |
-|---|---|---|
-| 🔜 *Em breve* | Análise de dados públicos brasileiros | Python · SQL · Power BI |
-| 🔜 *Em breve* | Primeiro projeto de IA | Python |
+Atualmente, estou construindo minha base em programação e explorando o universo dos dados.
+
+> 🥀 Acredito que cada linha de código é uma oportunidade de aprender algo novo.
 
 ---
 
-## 📈 GitHub em números
+## 🧠 Áreas de interesse
 
-<div align="center">
+- 📊 Análise e visualização de dados
+- 🐍 Python e programação
+- 🗄️ Banco de dados e SQL
+- 📈 Dashboards e Business Intelligence
+- 🤖 Inteligência Artificial
+- 📱 Desenvolvimento Android
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gabiecarvalh&show_icons=true&theme=tokyonight&hide_border=true" alt="estatísticas" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabiecarvalh&layout=compact&theme=tokyonight&hide_border=true" alt="linguagens" />
+---
 
+## 🛠️ Tecnologias e ferramentas
+
+**Praticando**
+
+<div>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portugol-8B1E3F?style=for-the-badge" />
+</div>
+
+**Em aprendizado**
+
+<div>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-CC6699?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-D4A017?style=for-the-badge&logo=powerbi&logoColor=black" />
+</div>
+
+**Ferramentas**
+
+<div>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </div>
 
 ---
 
-## 🎯 Foco atual
+## 💻 Projetos em destaque
 
-- [ ] Primeiro projeto de dados com bases públicas
-- [ ] Aprofundar SQL (joins, CTEs, window functions)
-- [ ] Dashboard completo no Power BI
-- [ ] Projeto simples de IA
-- [ ] App em Kotlin
+### 🗂️ [OrganizaTarefas](https://github.com/gabiecarvalh/OrganizaTarefas)
+
+Aplicação web para organização de atividades do dia a dia.
+
+- Adicionar e excluir tarefas.
+- Marcar atividades como concluídas.
+- Filtrar tarefas.
+- Organizar atividades diretamente no navegador.
+
+### 🏨 [Hotel Terabithia](https://github.com/gabiecarvalh/hotel-terabithia)
+
+Sistema de gerenciamento hoteleiro desenvolvido em Kotlin.
+
+- Cadastro de hóspedes.
+- Gerenciamento de reservas.
+- Organização de eventos.
+- Cálculos de custos e relatórios.
+
+### 🐍 [Hora de Codar — Portugol](https://github.com/gabiecarvalh/hora-de-codar-primeiros-passos)
+
+Exercícios de lógica de programação e primeiros passos no desenvolvimento.
+
+### 💜 [Hora de Codar — Kotlin](https://github.com/gabiecarvalh/hora-de-codar-primeiros-passos-kotlin)
+
+Exercícios práticos para desenvolver a lógica de programação utilizando Kotlin.
 
 ---
 
-## 📫 Vamos conversar?
+## 🎯 Meus objetivos
+
+- [ ] Desenvolver meu primeiro projeto de análise de dados.
+- [ ] Aprender Python aplicado à análise de dados.
+- [ ] Estudar SQL e modelagem de banco de dados.
+- [ ] Criar dashboards utilizando Power BI.
+- [ ] Explorar conceitos de inteligência artificial.
+- [ ] Desenvolver projetos que demonstrem minha evolução.
+
+---
+
+## 📊 Minha atividade no GitHub
+
+Acompanhe meus repositórios, estudos e contribuições diretamente pelo meu perfil.
+
+[![GitHub](https://img.shields.io/badge/GitHub-gabiecarvalh-8B1E3F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabiecarvalh)
+
+---
+
+## 📫 Contato
+
+**E-mail:** gabrieladdcarvalho@gmail.com
+
+**GitHub:** [@gabiecarvalh](https://github.com/gabiecarvalh)
+
+---
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriela-de-carvalho-aa19b1266/)
-[![Gmail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrieladdcarvalho@gmail.com)
+*Obrigada por visitar meu perfil! 🥀*
+
+**Sempre aprendendo. Sempre evoluindo.**
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="rodapé"/>
