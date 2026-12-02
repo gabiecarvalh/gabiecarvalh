@@ -1,143 +1,83 @@
-<img src="banner.svg" alt="Gabriela de Carvalho: uma tela de batalha em pixel art em que ela vence um bug selvagem" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Gabriela%20de%20Carvalho&fontSize=40&fontColor=ffffff&animation=fadeIn&desc=Dados%20%E2%80%A2%20IA%20%E2%80%A2%20Kotlin&descAlignY=68" width="100%" alt="banner"/>
 
-<p align="center">
-  <a href="#projetos"><img src="nav-projetos.svg" width="23%" alt="Projetos"></a>
-  <a href="#sobre"><img src="nav-sobre.svg" width="23%" alt="Sobre"></a>
-  <a href="#itens"><img src="nav-itens.svg" width="23%" alt="Itens"></a>
-  <a href="#contato"><img src="nav-contato.svg" width="23%" alt="Contato"></a>
-</p>
+---
 
-## Sobre
+## 👩‍💻 Sobre mim
 
-```
-GABRIELA - ATK SQL  DEF Git
-* Estudante de Análise e Desenvolvimento de Sistemas.
-* Transforma dados em respostas e quer fazer IA de verdade.
-```
+Sou estudante de **ADS** e gosto de descobrir o que os dados têm a dizer.
+Aqui eu guardo meus projetos de **análise de dados**, **inteligência artificial** e **desenvolvimento Android**.
 
-```
-GABRIELA
-LV    1   estudante de ADS
-FOCO      dados e IA
-EXP       SQL, Power BI, Python, Kotlin
-```
+> 💡 *"Dados sem contexto são só números. Com contexto, viram decisões."*
 
-<details>
-<summary><code>* ???</code></summary>
+---
 
-<br>
+## 🛠️ Minha caixa de ferramentas
 
-```sql
-SELECT * FROM medo;
--- 0 linhas retornadas.
-```
+<div align="center">
 
-```
-* Você encontrou um segredo.
-* Gabriela se sentiu cheia de curiosidade.
-```
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-</details>
+</div>
 
-<img src="divisor.svg" alt="" width="100%">
+---
 
-## Itens
+## 🗺️ Minha jornada
 
-```
-* Você abriu o inventário.
+```mermaid
+flowchart LR
+    A[📚 Faculdade de ADS] --> B[🐍 Python + SQL]
+    B --> C[📊 Power BI]
+    C --> D[🤖 IA e Machine Learning]
+    A --> E[📱 Kotlin + Android]
+    D --> F[🚀 Projetos no GitHub]
+    E --> F
 ```
 
-| Item | Efeito |
-|---|---|
-| SQL | Extrai respostas de qualquer tabela |
-| Power BI | Transforma números em painéis |
-| Python | Automatiza, analisa e treina modelos |
-| Kotlin | Cria apps Android |
-| Git | Ponto de salvamento. Guarda o progresso de cada projeto |
-| Stack Overflow | Super eficaz contra bugs selvagens |
+---
 
-<img src="divisor.svg" alt="" width="100%">
+## 🚧 Projetos em destaque
 
-## Projetos
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| 🔜 *Em breve* | Análise de dados públicos brasileiros | Python · SQL · Power BI |
+| 🔜 *Em breve* | Primeiro projeto de IA | Python |
 
-```
-* ??? se aproxima.
-```
+---
 
-| Encontro | O que acontece | Stack | Status |
-|---|---|---|---|
-| ??? | Análise de dados públicos brasileiros | SQL, Python, Power BI | Em breve |
-| ??? | Primeiro modelo de machine learning | Python | Em breve |
+## 📈 GitHub em números
 
-```
-* Você sente que vem coisa boa por aí.
-* Os encontros aparecem aqui conforme ficarem prontos.
-```
+<div align="center">
 
-<details>
-<summary>Treinando agora</summary>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=gabiecarvalh&show_icons=true&theme=tokyonight&hide_border=true" alt="estatísticas" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabiecarvalh&layout=compact&theme=tokyonight&hide_border=true" alt="linguagens" />
 
-<br>
+</div>
 
-Para subir para o LV 2:
+---
 
-- [ ] SQL: joins, CTEs e window functions
+## 🎯 Foco atual
+
+- [ ] Primeiro projeto de dados com bases públicas
+- [ ] Aprofundar SQL (joins, CTEs, window functions)
 - [ ] Dashboard completo no Power BI
-- [ ] Primeiro modelo de machine learning
+- [ ] Projeto simples de IA
+- [ ] App em Kotlin
 
-</details>
+---
 
-<img src="divisor.svg" alt="" width="100%">
+## 📫 Vamos conversar?
 
-## Desafio
+<div align="center">
 
-```
-* Um NULL selvagem apareceu!
-* Qual consulta encontra os clientes sem telefone cadastrado?
-```
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriela-de-carvalho-aa19b1266/)
+[![Gmail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrieladdcarvalho@gmail.com)
 
-```sql
--- Opção A
-SELECT * FROM clientes WHERE telefone = NULL;
+</div>
 
--- Opção B
-SELECT * FROM clientes WHERE telefone IS NULL;
-```
-
-<details>
-<summary>Escolher uma resposta</summary>
-
-<br>
-
-```
-* Opção B. Foi super eficaz!
-```
-
-NULL significa "valor desconhecido". Comparar qualquer coisa com `=` contra NULL nunca dá verdadeiro (nem `NULL = NULL`). Por isso o correto é `IS NULL`.
-
-</details>
-
-<img src="divisor-star.svg" alt="" width="100%">
-
-## Contato
-
-```
-* Um brilho amarelo ilumina o caminho.
-* O que você vai fazer?
-```
-
-<p align="center">
-  <a href="https://github.com/SEU_USUARIO/SEU_USUARIO/issues/new?title=Elogio&body=Deixe%20aqui%20o%20seu%20recado%21"><img src="act-elogiar.svg" width="30%" alt="Elogiar: deixar um recado aqui no GitHub"></a>
-  <a href="SEU_LINK_DO_LINKEDIN"><img src="act-conversar.svg" width="30%" alt="Conversar no LinkedIn"></a>
-  <a href="mailto:SEU_EMAIL?subject=Oi%2C%20Gabriela"><img src="act-contratar.svg" width="30%" alt="Contratar: enviar e-mail"></a>
-</p>
-
-<p align="center"><sub>ELOGIAR abre um recado público aqui no GitHub (é preciso ter conta).</sub></p>
-
-<p align="center">
-  <img src="salvar.svg" alt="Tela de salvar: Gabriela, LV 1, perfil do GitHub" width="60%">
-</p>
-
-```
-* (Perfil salvo.)
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="rodapé"/>
